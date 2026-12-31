@@ -29,5 +29,5 @@ jobs:
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: AmberOS-Personal-AI-v4-APK
+          name: AmberOS-Personal-AI-v5-APK
           path: app/build/outputs/apk/debug/app-debug.apk
